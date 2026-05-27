@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hệ thống kiếm $5 đầu tiên</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua để tới nội dung chính</a>
+
+    <header class="app-header">
+      <div class="header-copy">
+        <p class="eyebrow">Bán tự động, luôn cần bạn duyệt, gần như không tốn phí</p>
+        <h1>Hệ thống kiếm $5 đầu tiên</h1>
+        <p class="header-subtitle">
+          Bảng điều khiển cục bộ giúp bạn bán dịch vụ đánh giá CV nhỏ một cách hợp lệ, nhanh và có thể lặp lại.
+        </p>
+        <div class="action-row">
+          <a class="copy-button header-link" href="/customer.html" target="_blank" rel="noreferrer">Mở trang khách hàng</a>
+        </div>
+      </div>
+      <div class="stat-strip" aria-label="Tóm tắt tiến độ">
+        <div class="stat"><span class="stat-label">Mục tiêu</span><strong>$5</strong></div>
+        <div class="stat"><span class="stat-label">Đã kiếm</span><strong id="earnedStat">$0</strong></div>
+        <div class="stat"><span class="stat-label">Khách tiềm năng</span><strong id="leadStat">0</strong></div>
+        <div class="stat"><span class="stat-label">Nơi hợp lệ</span><strong id="placeStat">0</strong></div>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Các phần trong dashboard">
+      <button id="autopilot-tab" class="tab-button active" type="button" data-tab="autopilot" aria-selected="true">Tự động chuẩn bị</button>
+      <button id="demo-tab" class="tab-button" type="button" data-tab="demo" aria-selected="false">Hướng dẫn demo</button>
+      <button id="strategy-tab" class="tab-button" type="button" data-tab="strategy" aria-selected="false">Chiến lược</button>
+      <button id="generate-tab" class="tab-button" type="button" data-tab="generate" aria-selected="false">Tạo nội dung</button>
+      <button id="leads-tab" class="tab-button" type="button" data-tab="leads" aria-selected="false">Khách tiềm năng</button>
+      <button id="delivery-tab" class="tab-button" type="button" data-tab="delivery" aria-selected="false">Giao đơn</button>
+      <button id="places-tab" class="tab-button" type="button" data-tab="places" aria-selected="false">Nơi đăng</button>
+      <button id="daily-tab" class="tab-button" type="button" data-tab="daily" aria-selected="false">Kế hoạch ngày</button>
+      <button id="risk-tab" class="tab-button" type="button" data-tab="risk" aria-selected="false">Kiểm tra rủi ro</button>
+    </nav>
+
+    <main id="main">
+      <section class="tab-panel active" id="autopilot" aria-labelledby="autopilot-tab">
+        <div class="section-grid">
+          <article class="panel wide guide-hero">
+            <div class="panel-heading">
+              <p class="eyebrow">Tự động tối đa nhưng vẫn hợp lệ</p>
+              <h2>App không thể tự gửi thay bạn, nhưng có thể chuẩn bị gần như hết</h2>
+            </div>
+            <p>
+              App này soạn bài đăng, tin nhắn, checklist, mẫu giao hàng và hàng đợi việc hôm nay.
+              Bạn vẫn phải tự đọc luật, duyệt nội dung và bấm gửi/đăng thủ công để tránh spam hoặc vi phạm nền tảng.
+            </p>
+            <div class="callout">
+              <strong>Ranh giới bắt buộc:</strong> không tự đăng bài, không tự nhắn người lạ, không tự nhận tiền,
+              không tự giao sản phẩm khi bạn chưa kiểm tra.
+            </div>
+            <div class="action-row">
+              <button class="primary-button" id="buildAutopilotButton" type="button">Chuẩn bị hàng đợi hôm nay</button>
+              <button class="copy-button" type="button" data-open-tab="places">Kiểm tra nơi đăng</button>
+              <button class="copy-button" type="button" data-open-tab="leads">Xem khách tiềm năng</button>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><p class="eyebrow">App tự làm</p><h2>Những việc đã tự động hóa</h2></div>
+            <ul class="clean-list">
+              <li>Tạo lời chào bán $5 và các bài đăng bán hàng.</li>
+              <li>Tạo tin nhắn trả lời khách và mẫu nhắn lại.</li>
+              <li>Tạo mẫu lấy thông tin, lệnh nhắc AI an toàn và báo cáo giao hàng.</li>
+              <li>Theo dõi khách tiềm năng, tiền đã thu và nơi được phép đăng.</li>
+              <li>Tạo checklist mỗi ngày để bạn không phải nghĩ lại từ đầu.</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><p class="eyebrow">Bạn phải làm</p><h2>Phần không thể tự động hợp lệ</h2></div>
+            <ul class="clean-list">
+              <li>Đọc luật của group/nền tảng trước khi đăng.</li>
+              <li>Duyệt và bấm đăng bằng tài khoản thật của bạn.</li>
+              <li>Trả lời người quan tâm sau khi họ cho phép.</li>
+              <li>Nhập khách tiềm năng thật vào bảng theo dõi.</li>
+              <li>Nhận tiền theo cách nền tảng cho phép.</li>
+              <li>Kiểm tra sản phẩm trước khi gửi khách.</li>
+            </ul>
+          </article>
+
+          <article class="panel output-panel">
+            <div class="panel-heading row-heading"><div><p class="eyebrow">Hàng đợi hôm nay</p><h2>Làm theo thứ tự này</h2></div><button class="copy-button" type="button" data-copy="autopilotQueueOutput">Sao chép</button></div>
+            <pre id="autopilotQueueOutput" class="copy-area"></pre>
+          </article>
+
+          <article class="panel output-panel">
+            <div class="panel-heading row-heading"><div><p class="eyebrow">Bài đăng đã soạn sẵn</p><h2>Bạn chỉ sửa và tự đăng</h2></div><button class="copy-button" type="button" data-copy="autopilotPostOutput">Sao chép</button></div>
+            <pre id="autopilotPostOutput" class="copy-area"></pre>
+          </article>
+
+          <article class="panel wide output-panel">
+            <div class="panel-heading row-heading"><div><p class="eyebrow">Tin nhắn nếu có người quan tâm</p><h2>Chỉ gửi sau khi họ bình luận/nhắn tin trước</h2></div><button class="copy-button" type="button" data-copy="autopilotReplyOutput">Sao chép</button></div>
+            <pre id="autopilotReplyOutput" class="copy-area"></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="demo" aria-labelledby="demo-tab">
+        <div class="section-grid">
+          <article class="panel wide guide-hero">
+            <div class="panel-heading"><p class="eyebrow">Hướng dẫn nhanh</p><h2>Làm theo demo này để hiểu cách kiếm $5 đầu tiên</h2></div>
+            <p>App này không tự động gửi tin nhắn hay đăng bài. Nó giúp bạn tạo bản nháp, theo dõi khách tiềm năng và giao một đơn đánh giá nhanh CV giá $5.</p>
+            <div class="action-row">
+              <button class="primary-button" type="button" data-open-tab="places">Bắt đầu: tìm nơi đăng hợp lệ</button>
+              <button class="copy-button" type="button" data-open-tab="generate">Xem bài đăng mẫu</button>
+              <button class="copy-button" type="button" data-open-tab="delivery">Xem cách giao đơn</button>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><p class="eyebrow">10 phút đầu tiên</p><h2>Bạn cần làm gì ngay bây giờ</h2></div>
+            <ol class="number-list">
+              <li>Vào <strong>Nơi đăng</strong>, bấm <strong>Nạp nơi đăng mẫu</strong>.</li>
+              <li>Đọc luật từng nơi. Nơi nào được đăng thì để <strong>Hợp lệ</strong>.</li>
+              <li>Vào <strong>Tạo nội dung</strong>, sao chép một bài và sửa lại theo giọng của bạn.</li>
+              <li>Đăng thủ công ở đúng nơi cho phép. Không spam, không nhắn hàng loạt.</li>
+              <li>Có ai hỏi thì thêm vào <strong>Khách tiềm năng</strong>.</li>
+              <li>Khi khách đồng ý trả $5, vào <strong>Giao đơn</strong> để lấy mẫu lấy thông tin và mẫu báo cáo.</li>
+            </ol>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><p class="eyebrow">Dữ liệu demo</p><h2>Muốn xem thử luồng khách tiềm năng?</h2></div>
+            <p class="muted">Nút này tạo một khách tiềm năng giả lập tên "Demo Minh" và nạp danh sách nơi đăng mẫu.</p>
+            <div class="action-row vertical">
+              <button class="primary-button" id="loadDemoButton" type="button">Nạp demo mẫu</button>
+              <button class="ghost-button" id="clearDemoButton" type="button">Xóa demo mẫu</button>
+            </div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-heading"><p class="eyebrow">Kịch bản mẫu</p><h2>Giả sử có khách đầu tiên hỏi bạn</h2></div>
+            <div class="demo-flow">
+              <div><span class="arch-step">1</span><strong>Bạn đăng bài</strong><p>Sao chép bài trong Tạo nội dung, sửa lại, đăng thủ công ở group cho phép.</p></div>
+              <div><span class="arch-step">2</span><strong>Khách hỏi</strong><p>"Mình muốn bạn xem CV để ứng tuyển thực tập IT support."</p></div>
+              <div><span class="arch-step">3</span><strong>Bạn ghi khách tiềm năng</strong><p>Thêm vào Khách tiềm năng: nguồn, nhu cầu, trạng thái, báo giá $5.</p></div>
+              <div><span class="arch-step">4</span><strong>Bạn chốt phạm vi</strong><p>Sao chép mẫu lấy thông tin, hỏi CV + vị trí mục tiêu + xác nhận không bịa thông tin.</p></div>
+              <div><span class="arch-step">5</span><strong>Bạn giao hàng</strong><p>Gửi báo cáo: 10 điểm sửa, 3 bullet viết lại, 1 ưu tiên cần sửa trước khi ứng tuyển.</p></div>
+            </div>
+          </article>
+
+          <article class="panel wide output-panel">
+            <div class="panel-heading row-heading"><div><p class="eyebrow">Tin nhắn mẫu đầu tiên</p><h2>Sao chép khi có người bình luận "quan tâm"</h2></div><button class="copy-button" type="button" data-copy="demoReplyOutput">Sao chép</button></div>
+            <pre id="demoReplyOutput" class="copy-area"></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="strategy" aria-labelledby="strategy-tab">
+        <div class="section-grid">
+          <article class="panel wide">
+            <div class="panel-heading"><p class="eyebrow">Hướng đi đã chọn</p><h2>Đánh giá ấn tượng đầu tiên cho CV và LinkedIn trong ngày</h2></div>
+            <p>Đây là hướng hợp lệ nhanh nhất vì sản phẩm giao nhỏ, người mua đã hiểu nỗi đau và bạn có thể tạo kết quả hữu ích bằng kỹ năng IT, viết và AI cơ bản.</p>
+            <div class="callout"><strong>Không bán bằng cấp giả, hồ sơ xin việc giả, bài học/bài kiểm tra hộ, đánh giá giả hoặc cam kết có việc.</strong> Bạn chỉ bán chỉnh sửa, làm rõ, định dạng và góp ý định vị hồ sơ.</div>
+          </article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Khách hàng mục tiêu</p><h2>Người Việt mới bắt đầu ứng tuyển bằng tiếng Anh</h2></div><ul class="clean-list"><li>Sinh viên và người mới ra trường</li><li>Người tìm vị trí thực tập</li><li>Ứng viên ít kinh nghiệm trong IT, hành chính, bán hàng, hỗ trợ hoặc marketing</li><li>Người có CV tiếng Anh còn chung chung hoặc gượng</li></ul></article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Giá trị mang lại</p><h2>Góp ý hữu ích trong 24 giờ</h2></div><ul class="clean-list"><li>Chỉ rõ lỗi và cơ hội bị bỏ lỡ</li><li>Gợi ý câu chữ thân thiện với ATS</li><li>Tiếng Anh tốt hơn nhưng không bịa kinh nghiệm</li><li>Giá thấp, ít rủi ro, giao nhanh</li></ul></article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Giá</p><h2>Bắt đầu thật nhỏ</h2></div><ul class="clean-list"><li><strong>$5:</strong> đánh giá nhanh, 10 điểm sửa, 3 bullet viết lại</li><li><strong>$9:</strong> đánh giá nhanh kèm tiêu đề/phần giới thiệu LinkedIn</li><li><strong>$15:</strong> chỉnh CV một trang với một lần sửa</li></ul></article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Nguồn khách hợp lệ</p><h2>Tiếp cận theo luật trước</h2></div><ul class="clean-list"><li>Nhóm Facebook cho phép đăng dịch vụ hoặc luồng quảng bá</li><li>LinkedIn cá nhân và bình luận hữu ích</li><li>Gian hàng Fiverr để khách tự tìm đến</li><li>Upwork khi có Connect miễn phí hoặc lời mời phù hợp</li><li>Cộng đồng trường, cựu sinh viên và tìm việc nơi cho phép hỗ trợ trả phí</li></ul></article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="generate" aria-labelledby="generate-tab">
+        <div class="workspace-grid">
+          <aside class="panel control-panel">
+            <div class="panel-heading"><p class="eyebrow">Đầu vào</p><h2>Tùy chỉnh lời chào bán</h2></div>
+            <form id="settingsForm" class="stacked-form">
+              <label>Tên hiển thị của bạn<input id="sellerName" name="sellerName" type="text" autocomplete="name"></label>
+              <label>Dịch vụ chính<select id="serviceType" name="serviceType"><option value="cv">Đánh giá CV cho ứng tuyển tiếng Anh</option><option value="linkedin">Đánh giá ấn tượng đầu tiên cho LinkedIn</option><option value="bundle">Đánh giá nhanh CV kèm LinkedIn</option></select></label>
+              <label>Khách hàng mục tiêu<input id="targetCustomer" name="targetCustomer" type="text"></label>
+              <label>Giá lời chào bán đầu tiên<input id="starterPrice" name="starterPrice" type="text" inputmode="decimal"></label>
+              <label>Thời gian giao<input id="turnaround" name="turnaround" type="text"></label>
+              <label>Góc ngôn ngữ<input id="languageAngle" name="languageAngle" type="text"></label>
+              <button class="primary-button" type="submit">Tạo bản nháp</button>
+            </form>
+          </aside>
+          <div class="output-column">
+            <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Lời chào bán</p><h2>Gói dịch vụ nhỏ</h2></div><button class="copy-button" type="button" data-copy="offerOutput">Sao chép</button></div><pre id="offerOutput" class="copy-area"></pre></article>
+            <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Mẫu năng lực</p><h2>3 mô tả mẫu</h2></div><button class="copy-button" type="button" data-copy="portfolioOutput">Sao chép</button></div><pre id="portfolioOutput" class="copy-area"></pre></article>
+            <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Bài đăng</p><h2>5 bài bán hàng ngắn</h2></div><button class="copy-button" type="button" data-copy="postsOutput">Sao chép</button></div><pre id="postsOutput" class="copy-area"></pre></article>
+            <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Tin trả lời</p><h2>5 mẫu tin nhắn cho khách</h2></div><button class="copy-button" type="button" data-copy="dmOutput">Sao chép</button></div><pre id="dmOutput" class="copy-area"></pre></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="leads" aria-labelledby="leads-tab">
+        <div class="workspace-grid">
+          <aside class="panel control-panel">
+            <div class="panel-heading"><p class="eyebrow">Theo dõi</p><h2>Thêm khách tiềm năng hoặc đơn bán</h2></div>
+            <form id="leadForm" class="stacked-form">
+              <label>Tên khách tiềm năng<input id="leadName" name="leadName" type="text" required></label>
+              <label>Nguồn<input id="leadSource" name="leadSource" type="text" placeholder="Nhóm Facebook, LinkedIn, Fiverr"></label>
+              <label>Nhu cầu<input id="leadNeed" name="leadNeed" type="text" placeholder="Đánh giá CV, đánh giá LinkedIn"></label>
+              <label>Trạng thái<select id="leadStatus" name="leadStatus"><option>Mới</option><option>Đã gửi bản nháp</option><option>Đang chờ thanh toán</option><option>Đã thanh toán</option><option>Đã giao</option><option>Mất khách tiềm năng</option></select></label>
+              <label>Số tiền đã báo giá USD<input id="quotedAmount" name="quotedAmount" type="number" min="0" step="0.01" value="5"></label>
+              <label>Số tiền đã trả USD<input id="paidAmount" name="paidAmount" type="number" min="0" step="0.01" value="0"></label>
+              <label>Bước tiếp theo<input id="nextAction" name="nextAction" type="text" placeholder="Gửi giá sửa lại, giao bản đánh giá"></label>
+              <label>Ghi chú<textarea id="leadNotes" name="leadNotes" rows="4"></textarea></label>
+              <button class="primary-button" type="submit">Lưu khách tiềm năng</button>
+            </form>
+          </aside>
+          <div class="output-column">
+            <article class="panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Thu nhập</p><h2>Tiến độ $5 đầu tiên</h2></div><button class="ghost-button" id="clearLeadsButton" type="button">Xóa bảng theo dõi</button></div><div class="progress-wrap"><div class="progress-bar" aria-hidden="true"><span id="incomeProgress"></span></div><p id="incomeSummary" class="muted"></p></div></article>
+            <article class="panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Khách tiềm năng</p><h2>Luồng cơ hội</h2></div><div class="button-row"><button class="copy-button" id="exportButton" type="button">Xuất JSON</button><button class="copy-button" id="exportCsvButton" type="button">Xuất CSV</button><button class="copy-button" id="importButton" type="button">Nhập JSON</button></div></div><div id="leadList" class="lead-list"></div><textarea id="dataPort" class="data-port" rows="6" aria-label="Nhập và xuất dữ liệu khách tiềm năng"></textarea></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="delivery" aria-labelledby="delivery-tab">
+        <div class="section-grid">
+          <article class="panel wide"><div class="panel-heading"><p class="eyebrow">Phòng giao đơn</p><h2>Giao đơn trả phí đầu tiên mà không phải ứng biến</h2></div><p>Dùng các mẫu này sau khi người mua đồng ý dịch vụ: lấy thông tin trước, AI hỗ trợ đánh giá sau, bạn kiểm tra thủ công, rồi giao báo cáo sạch.</p><div class="callout"><strong>Cổng duyệt thủ công:</strong> không dán dữ liệu riêng tư của khách vào AI nếu chưa bỏ chi tiết cá nhân không cần thiết.</div></article>
+          <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Trước thanh toán</p><h2>Tin nhắn lấy thông tin khách</h2></div><button class="copy-button" type="button" data-copy="intakeOutput">Sao chép</button></div><pre id="intakeOutput" class="copy-area"></pre></article>
+          <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Trợ lý AI</p><h2>Lệnh nhắc đánh giá an toàn</h2></div><button class="copy-button" type="button" data-copy="aiPromptOutput">Sao chép</button></div><pre id="aiPromptOutput" class="copy-area"></pre></article>
+          <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Sản phẩm giao</p><h2>Mẫu báo cáo đánh giá nhanh</h2></div><button class="copy-button" type="button" data-copy="reportOutput">Sao chép</button></div><pre id="reportOutput" class="copy-area"></pre></article>
+          <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Sau khi giao</p><h2>Mẫu thanh toán, từ chối và nhắn lại</h2></div><button class="copy-button" type="button" data-copy="opsScriptsOutput">Sao chép</button></div><pre id="opsScriptsOutput" class="copy-area"></pre></article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="places" aria-labelledby="places-tab">
+        <article class="panel wide section-note"><div class="panel-heading"><p class="eyebrow">Vì sao vẫn cần bạn?</p><h2>Nơi đăng là bước chống spam</h2></div><p>Đây là nơi quyết định được đăng ở đâu. App không thể tự đăng bài vào group hay tự nhắn người lạ nếu không có phép. Cách hợp lệ nhất là app soạn sẵn, còn bạn đọc luật và bấm đăng.</p><div class="action-row"><button class="primary-button" type="button" data-open-tab="autopilot">Về Tự động chuẩn bị</button><button class="copy-button" type="button" data-open-tab="generate">Lấy bài đăng</button></div></article>
+        <div class="workspace-grid">
+          <aside class="panel control-panel">
+            <div class="panel-heading"><p class="eyebrow">Nguồn khách</p><h2>Theo dõi nơi được phép đăng</h2></div>
+            <form id="placeForm" class="stacked-form">
+              <label>Tên nơi đăng<input id="placeName" name="placeName" type="text" required placeholder="LinkedIn cá nhân, group Facebook, Fiverr"></label>
+              <label>Link<input id="placeUrl" name="placeUrl" type="url" placeholder="https://..."></label>
+              <label>Trạng thái luật<select id="placeRuleStatus" name="placeRuleStatus"><option>Cần kiểm tra trước</option><option>Hợp lệ</option><option>Chỉ trong luồng quảng bá</option><option>Không được phép</option></select></label>
+              <label>Hành động tốt nhất<input id="placeBestAction" name="placeBestAction" type="text" placeholder="Đăng mỗi tuần một lần, chỉ bình luận, tạo gian hàng"></label>
+              <label>Ngày đăng gần nhất<input id="placeLastPosted" name="placeLastPosted" type="date"></label>
+              <label>Ghi chú<textarea id="placeNotes" name="placeNotes" rows="4" placeholder="Link rule, ghi chú moderator, điều đã hiệu quả"></textarea></label>
+              <button class="primary-button" type="submit">Lưu nơi đăng</button>
+            </form>
+          </aside>
+          <div class="output-column">
+            <article class="panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Bản đồ nơi hợp lệ</p><h2>Hôm nay nên hành động ở đâu</h2></div><button class="ghost-button" id="seedPlacesButton" type="button">Nạp nơi đăng mẫu</button></div><div id="placeList" class="lead-list"></div></article>
+            <article class="panel output-panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Checklist trước khi đăng</p><h2>Dùng trước mọi bài đăng công khai</h2></div><button class="copy-button" type="button" data-copy="placeChecklistOutput">Sao chép</button></div><pre id="placeChecklistOutput" class="copy-area"></pre></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="daily" aria-labelledby="daily-tab">
+        <div class="section-grid">
+          <article class="panel"><div class="panel-heading row-heading"><div><p class="eyebrow">Hôm nay</p><h2 id="todayHeading">Danh sách việc hôm nay</h2></div><button class="ghost-button" id="resetTodayButton" type="button">Reset hôm nay</button></div><div id="dailyChecklist" class="checklist"></div></article>
+          <article class="panel wide"><div class="panel-heading"><p class="eyebrow">7 ngày</p><h2>Kế hoạch kiếm $5 đầu tiên</h2></div><div id="sevenDayPlan" class="timeline"></div></article>
+          <article class="panel wide"><div class="panel-heading"><p class="eyebrow">Giao đơn</p><h2>Checklist giao đánh giá nhanh</h2></div><ul class="clean-list two-column-list"><li>Hỏi CV hoặc nội dung LinkedIn và vị trí mục tiêu.</li><li>Xác nhận đây là chỉnh sửa/góp ý, không phải bịa hồ sơ hoặc làm đơn hộ.</li><li>Dùng AI nháp gợi ý cấu trúc, ngữ pháp và độ rõ ràng.</li><li>Tự kiểm tra mọi gợi ý theo kinh nghiệm thật của khách.</li><li>Giao 10 điểm sửa, 3 bullet viết lại và 1 đề xuất ưu tiên.</li><li>Xin phép trước khi dùng bản trước/sau đã ẩn danh làm mẫu sau này.</li></ul></article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="risk" aria-labelledby="risk-tab">
+        <div class="section-grid">
+          <article class="panel wide"><div class="panel-heading"><p class="eyebrow">Cổng phê duyệt</p><h2>Bắt buộc duyệt thủ công</h2></div><p>Công cụ này chỉ tạo bản nháp. Bạn phải duyệt trước khi gửi tin, đăng lời chào bán, liên hệ bất kỳ ai, dùng dữ liệu khách, nhận việc, tiêu tiền hoặc thay đổi tài khoản nền tảng.</p></article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Trước khi đăng</p><h2>Checklist rủi ro</h2></div><ul class="clean-list"><li>Tôi đã đọc luật group hoặc nền tảng.</li><li>Bài đã được tùy chỉnh, không đăng hàng loạt.</li><li>Bài nói rõ tôi cung cấp gì và không cung cấp gì.</li><li>Tôi không hứa có việc, phỏng vấn, điểm số hoặc kết quả đảm bảo.</li><li>Tôi không cung cấp gian lận học thuật hoặc làm test hộ.</li><li>Tôi dùng danh tính thật và nói đúng mức kinh nghiệm.</li></ul></article>
+          <article class="panel"><div class="panel-heading"><p class="eyebrow">Trước khi giao</p><h2>Checklist chất lượng</h2></div><ul class="clean-list"><li>Tôi đã bỏ dữ liệu riêng tư khỏi lệnh nhắc AI khi có thể.</li><li>Tôi đã tự kiểm tra bản cuối.</li><li>Tôi không bịa kỹ năng, công ty, bằng cấp, ngày tháng hoặc số liệu.</li><li>Tôi trình bày điểm chưa chắc như gợi ý, không phải sự thật.</li><li>Tôi giao đúng những gì đã hứa theo giá.</li><li>Tôi đã hỏi trước khi dùng tài liệu khách làm mẫu.</li></ul></article>
+          <article class="panel wide"><div class="panel-heading"><p class="eyebrow">Công cụ cần dùng</p><h2>Bộ công cụ miễn phí hoặc gần như miễn phí</h2></div><div class="tool-grid"><div><strong>Bảng điều khiển này</strong><span>bản nháp, theo dõi, kế hoạch ngày</span></div><div><strong>Google Docs</strong><span>tài liệu giao hàng</span></div><div><strong>Canva miễn phí</strong><span>hình mẫu tùy chọn</span></div><div><strong>ChatGPT/công cụ AI miễn phí</strong><span>hỗ trợ nháp, bạn tự duyệt</span></div><div><strong>Facebook/LinkedIn/Fiverr</strong><span>tìm khách hợp lệ</span></div><div><strong>PayPal/Wise/chuyển khoản nội địa</strong><span>chỉ dùng khi nền tảng cho phép</span></div></div></article>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
